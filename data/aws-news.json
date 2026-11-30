@@ -1,8 +1,482 @@
 {
-  "updated": "2026-11-23 19:46 UTC",
+  "updated": "2026-11-30 20:45 UTC",
   "note": "Cumulative AWS What's New archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 691,
+  "count": 788,
   "items": [
+    {
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "date": "2026-11-30",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network. \nAWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you d"
+    },
+    {
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "date": "2026-11-30",
+      "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running "
+    },
+    {
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+      "date": "2026-11-30",
+      "summary": "Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your questions and collects your updates in Feed, and now it also keeps up with the chan"
+    },
+    {
+      "title": "New features for AWS Quick include Kiro integration and a shared license",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+      "date": "2026-11-30",
+      "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Q"
+    },
+    {
+      "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+      "date": "2026-11-29",
+      "summary": "Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy, and pull paid container images in the same registry they already use. Software publishers sell these images through AWS Marketplace and distribute them from the same registry they use for "
+    },
+    {
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "date": "2026-11-29",
+      "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disruptin"
+    },
+    {
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+      "date": "2026-11-29",
+      "summary": "Today,&nbsp;AWS Certificate Manager (ACM)&nbsp;announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let the"
+    },
+    {
+      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+      "date": "2026-11-29",
+      "summary": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced"
+    },
+    {
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "date": "2026-11-29",
+      "summary": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers wi"
+    },
+    {
+      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+      "date": "2026-11-29",
+      "summary": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads a"
+    },
+    {
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+      "date": "2026-11-29",
+      "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. \nMany agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no conn"
+    },
+    {
+      "title": "Amazon SageMaker AI announces SageMaker AI optimizer, an agent-guided experience to evaluate, improve, and monitor models",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
+      "date": "2026-11-29",
+      "summary": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience that helps ML engineers and data scientists find or build a model that meets your quality, latency, and cost criteria. It also keeps that model meeting those criteria in production. Teams moving generative AI applicati"
+    },
+    {
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+      "date": "2026-11-29",
+      "summary": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business c"
+    },
+    {
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer que"
+    },
+    {
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "date": "2026-11-29",
+      "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation, in addition to AWS IAM Identity Center. AWS is also simplify"
+    },
+    {
+      "title": "Amazon Connect Customer now attributes evaluation scores to specific self-service AI agents",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer can now separately evaluate each AI agent that worked on a contact, providing managers with insight on which agents perform well and which need improvement. Managers can set up automated evaluations using out-of-the-box criteria \u2014 such as handoff rates and response completene"
+    },
+    {
+      "title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+      "date": "2026-11-29",
+      "summary": "AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer. A Terraform provider connects Terraform to a service, allowing you to define and manage agentic CX designer resources as code. You can now version, review, and deploy these applications with the s"
+    },
+    {
+      "title": "AWS Quick for legal teams (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
+      "date": "2026-11-29",
+      "summary": "Announcing legal capabilities for AWS Quick, available through specialized plugins that brings legal work into one governed workspace. Legal professionals have long coordinated across disconnected systems, re-establishing context in each one. Now, Quick connects those systems so attorneys can move f"
+    },
+    {
+      "title": "AWS Quick now includes Quick Docs (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+      "date": "2026-11-29",
+      "summary": "AWS Quick now offers Quick Docs in preview, AI-native documents where your team and agents work from first draft to final version in one place. Most work starts with one person and finishes with many, but drafts often lose their context when teams export them for review. With Quick Docs, the work an"
+    },
+    {
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+      "date": "2026-11-29",
+      "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects betwee"
+    },
+    {
+      "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+      "date": "2026-11-29",
+      "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Stateful guardrails evaluate each request with the application\u2019s system prompt and the relevant session history, not only the current message. Your application sends its system pro"
+    },
+    {
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+      "date": "2026-11-29",
+      "summary": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. \nA live inventory table is a continuously update"
+    },
+    {
+      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
+      "date": "2026-11-29",
+      "summary": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. \nPreviously, to get "
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "date": "2026-11-29",
+      "summary": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media inges"
+    },
+    {
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+      "date": "2026-11-29",
+      "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workl"
+    },
+    {
+      "title": "Simplified external tool integration for AgentCore harness is now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+      "date": "2026-11-29",
+      "summary": "Amazon Bedrock AgentCore now provides a simplified console experience for connecting AgentCore harness agents to external tools in preview. Previously, developers needed to manage complex gateway constructions directly in their workflows. With this new console experience, an administrator sets up a "
+    },
+    {
+      "title": "AgentCore payments introduces agentic commerce capabilities, with Stripe, Paypal and Amazon Pay",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS introduces AgentCore payments for agentic e-commerce purchases as part of Amazon Bedrock AgentCore. Shopping agents on merchants' websites and apps already help buyers find products, but when it's time to pay, they send buyers to a separate checkout page. Developers can now use AgentCore "
+    },
+    {
+      "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details. The agent workspace recommends the next best action based on what has happened on the case and what it needs to reach resolut"
+    },
+    {
+      "title": "Announcing Amazon EC2 M9i instances (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+      "date": "2026-11-29",
+      "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview. These instances deliver up to 47% higher compute performance, and higher networking and Amazon Elastic Block St"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+      "date": "2026-11-29",
+      "summary": "Today, Amazon Bedrock AgentCore Runtime v2 supports agents built for x86 (x86_64). Until now, agents on Runtime had to run on ARM64, so teams whose agents depend on x86-native code (such as compiled libraries, vendor binaries, or tools with no ARM64 build) had to cross-compile and re-validate their "
+    },
+    {
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+      "date": "2026-11-29",
+      "summary": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazo"
+    },
+    {
+      "title": "AWS announces gated preview of Amazon EC2 at the edge",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Prev"
+    },
+    {
+      "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+      "date": "2026-11-29",
+      "summary": "Starting today, new compute optimized Amazon Elastic Compute Cloud (Amazon EC2) C9a instances, powered by sixth generation AMD EPYC processors, are available in preview. These instances deliver up to 20% higher compute performance, and higher networking and Amazon Elastic Block Store (Amazon EBS) ba"
+    },
+    {
+      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your p"
+    },
+    {
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by orga"
+    },
+    {
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentia"
+    },
+    {
+      "title": "AWS Backup now protects on-premises and self-managed workloads",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
+      "date": "2026-11-29",
+      "summary": "AWS Backup now extends centralized data protection to on-premises resources and self-managed workloads on AWS, using Cohesity data protection technology. You can unify protection of your AWS and on-premises workloads under one backup strategy, with the same backup policies, vaults, and security cont"
+    },
+    {
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+      "date": "2026-11-29",
+      "summary": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running application is challenging. Developers and AI"
+    },
+    {
+      "title": "AWS Systems Manager Cloud Extensions is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+      "date": "2026-11-29",
+      "summary": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant cont"
+    },
+    {
+      "title": "AWS announces the Multicloud Placement Advisor",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+      "date": "2026-11-29",
+      "summary": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud service providers. Without an objective way to decide where a workload belongs, place"
+    },
+    {
+      "title": "Amazon Connect Customer Profiles announces predictive insights with new intent signals",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-predictive-intent-signals/",
+      "date": "2026-11-29",
+      "summary": "Today, Amazon Connect Customer Profiles is announcing the general availability of AI-powered predictive insights capabilities that anticipate what customers need before they ask, designed to help human and AI agents to resolve issues faster, retain customers and grow revenue. Previously, agents ofte"
+    },
+    {
+      "title": "AWS expands system tables to 20 AWS services and adds analytics visualizations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+      "date": "2026-11-29",
+      "summary": "AWS now publishes metadata from 20 AWS services as more than 100 system tables that you can query as open Apache Iceberg tables. The tables include data from storage, database, streaming, analytics, and machine learning services and stay up to date in Amazon S3 Tables in your account. Query them wit"
+    },
+    {
+      "title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+      "date": "2026-11-29",
+      "summary": "Amazon SageMaker Unified Studio now offers system tables with daily snapshots of the projects, user profiles, and resources in each of your SageMaker Unified Studio domains, stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account. Administrators use this history to see which domain u"
+    },
+    {
+      "title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer now provides an AI-driven experience in the agent workspace, where AI agents organize what your contact center agents see around each customer problem as the conversation unfolds. Contact center agents spend hours each day in the agent workspace, which includes the contact co"
+    },
+    {
+      "title": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides walk contact center agents, back-office workers, and customers through workflows, "
+    },
+    {
+      "title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer now enables you to test and validate agentic voice and chat experiences with an AI agent that simulates an end customer. You can now define a persona that describes the end customer's communication style, language, and knowledge of your services and policies, as well as a sce"
+    },
+    {
+      "title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer agent workspace now offers real-time data integration, enabling agents to access and update customer information directly within the workspace without switching between applications. This new capability streamlines workflows and improves agent efficiency by providing immediat"
+    },
+    {
+      "title": "Chatting with your data in Amazon Connect Customer is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+      "date": "2026-11-29",
+      "summary": "Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detailed data behind every interaction. Amazon C"
+    },
+    {
+      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+      "date": "2026-11-29",
+      "summary": "AWS Transform for mainframe now includes, in preview, a modernization build agent that builds the modernized application from approved requirements. Previously, teams built service by service with their coding agents and coordinated each hand-off by hand, where a business rule could be dropped. With"
+    },
+    {
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+      "date": "2026-11-29",
+      "summary": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors in unmonitored areas, and environment ch"
+    },
+    {
+      "title": "Announcing Amazon EC2 High Memory U8inh instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+      "date": "2026-11-29",
+      "summary": "\u200b\u200bAmazon EC2 High Memory U8inh instances are now available, delivering up to 2,064 vCPUs and 48TB of memory \u2014 the most memory of any Amazon EC2 instance. Built on the HPE Compute Scale-Up Server 3250 platform and powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro S"
+    },
+    {
+      "title": "AWS announces Payments Manager",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/",
+      "date": "2026-11-29",
+      "summary": "\u200bAWS Payments Manager is a Microsoft Teams app that helps finance leaders pay AWS more efficiently, with less manual work, stronger financial governance, and a lower risk of account restrictions that can slow engineering work and customer commitments. Previously, enterprise customers had to manually"
+    },
+    {
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "date": "2026-11-29",
+      "summary": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI "
+    },
+    {
+      "title": "AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
+      "date": "2026-11-29",
+      "summary": "AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil &amp; gas, power &amp; utilities, financial services, automotive, and legal. \nConnected industry plugins can bring specialized tools, data, and"
+    },
+    {
+      "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
+      "date": "2026-11-29",
+      "summary": "AWS announces the new AWS Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers. The competency builds on the Partner-led FDE motion introduced earlier this year, alongside a $1"
+    },
+    {
+      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
+      "date": "2026-11-27",
+      "summary": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compactor roles independently. You set the size for each role when you create a cluster or "
+    },
+    {
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+      "date": "2026-11-27",
+      "summary": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon E"
+    },
+    {
+      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+      "date": "2026-11-27",
+      "summary": "Amazon Neptune now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give each agent, user or task its own graph without paying for the 16 m-NCU minimum of a provisioned graph. You choose a starting size"
+    },
+    {
+      "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "date": "2026-11-26",
+      "summary": "Amazon Relational Database Service (RDS) for PostgreSQL now supports the latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. We recommend that you upgrade to the latest minor versions to address Common Vulnerabilities and Exposures (CVEs) in prior versions of PostgreSQL, and to benefit from "
+    },
+    {
+      "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
+      "date": "2026-11-25",
+      "summary": "Today, AWS announces a developer preview of a new extension for orchestrating Lambda MicroVMs with Lambda durable functions. The extension adds durable operations for running work on MicroVMs and managing their lifecycle. You can use the new operations to build software factories, security scanners,"
+    },
+    {
+      "title": "Amazon CloudWatch Omni now integrates with PagerDuty",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/",
+      "date": "2026-11-25",
+      "summary": "Amazon CloudWatch Omni alerts can now automatically create PagerDuty incidents, so notifications flow directly into your existing incident management workflows. This reduces mean time to resolution (MTTR) by eliminating manual notification steps and ensuring consistent incident workflows.&nbsp; \nClo"
+    },
+    {
+      "title": "Amazon EC2 M8g instances are now available in Israel (Tel Aviv)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m8g-instances-telaviv-region/",
+      "date": "2026-11-25",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M8g instances are available in the Israel (Tel Aviv) region. These instances are powered by AWS Graviton4 processors and deliver up to 30% better performance compared to AWS Graviton3-based instances. Amazon EC2 M8g instances are built for ge"
+    },
+    {
+      "title": "Amazon EC2 M9gd instances are now available in Asia Pacific (Seoul)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/",
+      "date": "2026-11-25",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances are available in the Asia Pacific (Seoul) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads ru"
+    },
+    {
+      "title": "Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-publish-s3-tables",
+      "date": "2026-11-25",
+      "summary": "The optimized engine for observability in Amazon OpenSearch Service now lets customers who send observability data directly to OpenSearch publish that data to Amazon S3 Tables. These customers can search and analyze data in OpenSearch, but reusing it with other analytics and AI tools often requires "
+    },
+    {
+      "title": "Amazon EC2 C9gd instances now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9gd-instances-additional-regions/",
+      "date": "2026-11-25",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are available in the Europe (Ireland, Spain) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workload"
+    },
+    {
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9g-instances-additional-regions/",
+      "date": "2026-11-25",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Asia Pacific (Sydney), Europe (Ireland, Spain), and South America (S\u00e3o Paulo) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the"
+    },
+    {
+      "title": "Amazon EC2 M9g instances now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9g-instances-additional-regions/",
+      "date": "2026-11-25",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g instances, powered by AWS Graviton5 processors, are available in US West (N. California), Canada (Central), South America (S\u00e3o Paulo), and Asia Pacific (Seoul) regions. AWS Graviton5 processors are the fifth generation of custom-designed "
+    },
+    {
+      "title": "Elastic Load Balancing for Envoy is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available",
+      "date": "2026-11-25",
+      "summary": "Today, AWS announces the general availability of ELB for Envoy, a new load balancer type in Elastic Load Balancing (ELB) that runs open-source Envoy proxies. Platform teams that run Envoy themselves own upgrades, security patching, and capacity across Availability Zones (AZs). ELB for Envoy takes on"
+    },
+    {
+      "title": "Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+      "date": "2026-11-25",
+      "summary": "Amazon Transcribe Turbo, our next-generation speech-to-text model, is now in public preview in US East (Ohio) for batch and streaming. Turbo improves accuracy, supports custom vocabulary, and formats numbers, dates, currency, phone numbers and addresses following each locale's conventions. \n \n Strea"
+    },
+    {
+      "title": "AWS IoT Core now uses dedicated IPv6 address ranges for the HTTP rule action",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-dedicated-ipv6-ranges/",
+      "date": "2026-11-25",
+      "summary": "AWS IoT Core can now send traffic to HTTPS endpoints within a dedicated, published IPv6 address range. This launch enables you to configure your HTTPS endpoints to accept requests only from AWS IoT Core and block all other traffic, thereby reducing your endpoint's exposure to public internet.\nAWS Io"
+    },
+    {
+      "title": "AWS IoT Core quotas and usage are now visible in AWS Service Quotas console",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-quota-usage-monitoring/",
+      "date": "2026-11-25",
+      "summary": "AWS IoT Core now publishes its most used service quotas and your current usage against the quotas in AWS Service Quotas console, improving observability and monitoring of API limits and quotas. This launch enables you to monitor your service quota usage, set alarms before you are throttled, and requ"
+    },
+    {
+      "title": "AWS Device Farm now supports Android emulators and iOS simulators",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/device-farm-virtual-devices/",
+      "date": "2026-11-25",
+      "summary": "AWS Device Farm, a service for testing mobile and web apps, now supports Android emulators and iOS simulators alongside real devices for automated and manual testing, enabling faster testing at scale early in your development pipeline. With virtual devices, you can shift testing left to stages that "
+    },
+    {
+      "title": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+      "date": "2026-11-25",
+      "summary": "Trusted identity propagation (TIP) carries the identity of a human user or workload with requests to supported AWS Services. Customers can use that identity in IAM policy conditions for access control and to identify the originating human user or workload in AWS CloudTrail. AWS is expanding TIP to A"
+    },
+    {
+      "title": "Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
+      "date": "2026-11-24",
+      "summary": "Eligible customers can now access OpenAI\u2019s specialized cybersecurity models Daybreak Red: GPT-5.6 Cyber through the bedrock-runtime endpoint on Amazon Bedrock in AWS GovCloud (US).  Daybreak Red is designed for advanced, authorized tasks such as vulnerability research, exploit reproduction, and miti"
+    },
+    {
+      "title": "Amazon OpenSearch Serverless is now available in the Africa (Cape Town) Region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-serverless-available-cape-town-region/",
+      "date": "2026-11-24",
+      "summary": "Starting today, the next generation of Amazon OpenSearch Serverless is available in the AWS Africa (Cape Town) Region. Customers can now use a fully managed search, vector and analytics engine that provisions resources in seconds, auto scales instantly to meet changing demand, and scales to zero whe"
+    },
+    {
+      "title": "AWS CloudFormation makes resource coverage comprehensive with 206 new types",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/",
+      "date": "2026-11-24",
+      "summary": "AWS CloudFormation now supports 206 additional resource types across 88 services, including Amazon SageMaker Hub, Amazon Bedrock AgentCore PolicyEngine, and Amazon EC2 Snapshot. This closes key gaps in CloudFormation coverage and helps customers to standardize on safe and scalable infrastructure man"
+    },
+    {
+      "title": "Amazon Connect Customer dashboards now support grouping historical metrics by time interval",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-time-interval/",
+      "date": "2026-11-24",
+      "summary": "Amazon Connect Customer analytics dashboards now support grouping historical metrics by time interval on trailing widgets, giving contact center managers granular control over how performance data is visualized over time. Trailing widgets now display data grouped by 15-minute, 30-minute, one-hour, d"
+    },
+    {
+      "title": "Amazon OpenSearch Service optimized engine supports high-cardinality query and DSL",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-service-distributed-joins",
+      "date": "2026-11-24",
+      "summary": "Amazon OpenSearch Service now supports distributed joins, high-cardinality aggregations, and OpenSearch query DSL on the new engine. Observability data often spans logs, traces, and agent traces. Engineers and their AI agents must connect these datasets to determine what failed, where it failed, and"
+    },
+    {
+      "title": "Amazon RDS for SQL Server now supports up to 500 databases per instance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance",
+      "date": "2026-11-24",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports up to 500 databases per DB instance, up from the previous limit of 100. This higher density helps software as a service (SaaS) providers, multi-tenant applications, and other customers who run many databases on a DB instance"
+    },
     {
       "title": "AWS Partner Central expands analytics access with Partner Central Agents and Data Subscriptions",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/partner-analytics-agent-s3/",
@@ -62,6 +536,114 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-capacity-blocks-ml-flex-search/",
       "date": "2026-11-23",
       "summary": "Amazon EC2 Capacity Blocks for ML now lets customers search across multiple instance types and AWS Regions in a single search, making it easier to find and reserve the capacity their ML workloads need. With Capacity Blocks for ML, customers can reserve accelerated compute instances such as Amazon EC"
+    },
+    {
+      "title": "Amazon EC2 X8i instances are now available in the Asia Pacific (New Zealand) Region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-x8i-new-zealand/",
+      "date": "2026-11-23",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) X8i instances are available in the Asia Pacific (New Zealand) Region. These instances are powered by custom Intel Xeon 6 processors available only on AWS. X8i instances are SAP-certified and deliver the highest performance and fastest memory "
+    },
+    {
+      "title": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/configurable-aws-sign-in-duration/",
+      "date": "2026-11-23",
+      "summary": "AWS Sign-In now enables developers and AI agents to stay authenticated for up to 90 days without frequent sign-ins or consent prompts. With this launch, administrators can configure Sign-in duration, which controls how long an OAuth Sign-in session remains active, for individual IAM users and roles."
+    },
+    {
+      "title": "Amazon API Gateway announces API Portal",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/",
+      "date": "2026-11-23",
+      "summary": "Today, Amazon API Gateway announces API Portal, a new feature that discovers, governs, and documents the APIs and AI endpoints behind Amazon API Gateway, Application Load Balancer, and Amazon CloudFront across your AWS organization. \nMany organizations can't see which APIs are running, which were ne"
+    },
+    {
+      "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions/",
+      "date": "2026-11-23",
+      "summary": "Amazon SageMaker HyperPod now supports managed cluster extensions for Slurm clusters. You can install, configure, update, and remove managed features through the SageMaker AI console or API. The first two extensions cover observability and user management. Earlier, every observability or user manage"
+    },
+    {
+      "title": "Amazon OpenSearch Service now supports OpenSearch version 3.9",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-opensearch-3-9",
+      "date": "2026-11-23",
+      "summary": "You can now run OpenSearch version 3.9 on Amazon OpenSearch Service. OpenSearch 3.9 helps you reduce vector memory and storage, evaluate search quality with more large language model (LLM) providers, build more responsive AI agents, and control access to shared resources. \nThis release adds a new ha"
+    },
+    {
+      "title": "AWS WAF introduces simplified pricing",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing/",
+      "date": "2026-11-23",
+      "summary": "AWS WAF now offers simplified pricing that follows what you protect instead of how you configure it. Previously, you paid separate charges for each web ACL, rule, rule group subscription, and capacity tier, making every security decision a billing calculation. Now, your bill follows three dimensions"
+    },
+    {
+      "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+      "date": "2026-11-23",
+      "summary": "Automated AI endpoint discovery and protection are now generally available, enabling you to discover language model (LLM), Model Context Protocol (MCP), and Agent2Agent (A2A) endpoints behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS Organization and prote"
+    },
+    {
+      "title": "Amazon Connect Customer launches the ability to force logout agents directly from the analytics dashboard",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-force-logout/",
+      "date": "2026-11-23",
+      "summary": "Amazon Connect Customer now allows supervisors to force logout agents directly from the real-time analytics dashboard, eliminating the need to manually contact agents to end their sessions. Force logout ends all active agent sessions and records the logout event in the Login/Logout report, so agent "
+    },
+    {
+      "title": "Amazon Connect Customer now lets you test AI model version upgrades for automated evaluations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-test-ai-model-version-upgrades-automated-evaluations",
+      "date": "2026-11-23",
+      "summary": "Amazon Connect Customer now enables managers to test new AI model versions for automated evaluations before switching, so evaluation scores remain consistent through model upgrades. When a new version becomes available, managers can test how it would score the same contacts compared to the current v"
+    },
+    {
+      "title": "Amazon Connect Customer expands automated performance evaluations to 45 new languages",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-expands-automated-performance-evaluations-new-languages/",
+      "date": "2026-11-23",
+      "summary": "Amazon Connect Customer now uses generative AI to automate evaluations of human and AI agent performance in 45 additional languages, such as Arabic, Dutch, Indonesian, and Polish.&nbsp;Managers define custom evaluation criteria in natural language and receive AI-generated evaluations with justificat"
+    },
+    {
+      "title": "Amazon CloudFront is now available in the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud",
+      "date": "2026-11-23",
+      "summary": "Amazon CloudFront is now available in the AWS European Sovereign Cloud. Organizations with strict EU sovereignty requirements can now deliver websites, applications, and APIs with the performance, security, and scale of CloudFront, all within the EU. Until now, customers had to build and run their o"
+    },
+    {
+      "title": "Amazon SageMaker HyperPod extends AMI auto-patching to Slurm and inference on EKS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-patching-slurm-eks-inference/",
+      "date": "2026-11-23",
+      "summary": "Amazon SageMaker HyperPod now automatically patches AMIs on Slurm clusters and introduces a new AMI patching strategy for Amazon EKS clusters that deploy inference workloads. SageMaker HyperPod is purpose-built infrastructure for training and deploying foundation models at scale. Previously, patchin"
+    },
+    {
+      "title": "Amazon SageMaker HyperPod now detects and recovers hung training jobs on Slurm clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-slurm-hung-jobs/",
+      "date": "2026-11-23",
+      "summary": "Amazon SageMaker HyperPod now supports hung job detection for Slurm-orchestrated clusters, which finds training jobs that have stopped making progress and returns them to the job queue. SageMaker HyperPod helps you provision resilient clusters for training and deploying AI/ML models. Previously, a j"
+    },
+    {
+      "title": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/",
+      "date": "2026-11-23",
+      "summary": "AWS Quick now supports three-legged OAuth (3LO) with end-user permissions for Snowflake and Databricks.&nbsp;When end users in AWS Quick consume Chat, interactive dashboards, or Apps, queries run using their own Snowflake or Databricks identity. Governance policies configured in Snowflake or Databri"
+    },
+    {
+      "title": "Amazon SageMaker HyperPod now detects Kubernetes issues affecting training",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-k8s-monitoring-agent/",
+      "date": "2026-11-23",
+      "summary": "Amazon SageMaker HyperPod now detects Kubernetes issues that disrupt training, such as crash-looping device plugins or missing DaemonSets, on clusters orchestrated by Amazon EKS. SageMaker HyperPod is purpose-built infrastructure for AI/ML model development, with built-in fault tolerance and automat"
+    },
+    {
+      "title": "Amazon SageMaker HyperPod deep health check now validates training correctness",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-training-validation/",
+      "date": "2026-11-23",
+      "summary": "Amazon SageMaker HyperPod clusters orchestrated by Amazon EKS now support MultiNodeTrainingValidation, a deep health check that validates nodes train correctly before your jobs run. SageMaker HyperPod is purpose-built infrastructure for AI/ML model development, with built-in fault tolerance and auto"
+    },
+    {
+      "title": "RDS PostgreSQL now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/postgresql-19-amazon-rds-database-preview-environment/",
+      "date": "2026-11-23",
+      "summary": "Starting today, Amazon RDS for PostgreSQL 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon RDS PostgreSQL. \nPostgreSQL 19.0 introduces the REPACK command with a CONCURRENTLY option, which removes table and index bloat with minimal l"
+    },
+    {
+      "title": "AWS Quick brings AI-ready capabilities to your existing datasets",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-ai-ready-existing-datasets/",
+      "date": "2026-11-23",
+      "summary": "Today, AWS Quick makes your legacy datasets AI ready through the new technology stack used by its improved visual data preparation experience. This stack powers Dataset Semantics, topics and semantic models, and Dataset Evaluation. Data curators can add business context through dataset descriptions,"
     },
     {
       "title": "AWS Certificate Manager now supports Amazon N2 certificates for mTLS",
