@@ -1,8 +1,374 @@
 {
-  "updated": "2026-11-30 20:45 UTC",
+  "updated": "2026-12-07 21:20 UTC",
   "note": "Cumulative AWS What's New archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 788,
+  "count": 855,
   "items": [
+    {
+      "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+      "date": "2026-12-07",
+      "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio.&nbsp;From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regi"
+    },
+    {
+      "title": "AWS Quick introduces usage datasets for organization-wide observability",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/",
+      "date": "2026-12-07",
+      "summary": "AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rat"
+    },
+    {
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+      "date": "2026-12-07",
+      "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs acro"
+    },
+    {
+      "title": "AWS HealthOmics now supports runtime Nextflow configuration",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+      "date": "2026-12-07",
+      "summary": "AWS HealthOmics now supports Nextflow configuration for private workflows at run time, enabling you to customize settings such as task retry strategies, resource allocations, and process directives at run time. With runtime Nextflow configuration, you can iterate faster and adapt a single Nextflow w"
+    },
+    {
+      "title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+      "date": "2026-12-07",
+      "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps health"
+    },
+    {
+      "title": "Introducing the new Amazon Bedrock console",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+      "date": "2026-12-07",
+      "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you c"
+    },
+    {
+      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
+      "date": "2026-12-07",
+      "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without swi"
+    },
+    {
+      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+      "date": "2026-12-07",
+      "summary": "Durability for Amazon ElastiCache for Valkey is&nbsp;now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and"
+    },
+    {
+      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+      "date": "2026-12-07",
+      "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are"
+    },
+    {
+      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+      "date": "2026-12-07",
+      "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated "
+    },
+    {
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "date": "2026-12-04",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries.\nAWS Interconnect - last mile gives y"
+    },
+    {
+      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+      "date": "2026-12-04",
+      "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security an"
+    },
+    {
+      "title": "AWS Cloud WAN now supports Policy Dry Run",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
+      "date": "2026-12-02",
+      "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch m"
+    },
+    {
+      "title": "AWS Ops Agent code change risk analysis is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can"
+    },
+    {
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "date": "2026-12-02",
+      "summary": "Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the prod"
+    },
+    {
+      "title": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-aws-ops-agent-for-networking-preview/",
+      "date": "2026-12-02",
+      "summary": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It gives you accurate, verified answers to netwo"
+    },
+    {
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. \nYou can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only acce"
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "date": "2026-12-02",
+      "summary": "Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you ca"
+    },
+    {
+      "title": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. \nFor networking (preview), AWS Ops Agent uses automa"
+    },
+    {
+      "title": "AWS Ops Agent integrates with Well-Architected optimization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. \nIt prioritizes recommendations based on your business goals, impact, and effort, and provides ready-"
+    },
+    {
+      "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's "
+    },
+    {
+      "title": "AWS CodeDeploy agent now supports macOS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/",
+      "date": "2026-12-02",
+      "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2, on-premises servers, Amazon EC"
+    },
+    {
+      "title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+      "date": "2026-12-02",
+      "summary": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. \nFinding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans,"
+    },
+    {
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "date": "2026-12-02",
+      "summary": "Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared cluster"
+    },
+    {
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "date": "2026-12-02",
+      "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a targe"
+    },
+    {
+      "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers\u2019 own data centers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "date": "2026-12-02",
+      "summary": "AWS AI Factories now offer&nbsp;Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers\u2019 own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers\u2019 data centers. With this launch, custom"
+    },
+    {
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "date": "2026-12-02",
+      "summary": "Amazon Simple Email Service (SES) today announces Global Shared Delivery, a new capability that lets your email benefit from warmed shared IP addresses that SES operates across AWS Regions. This gives your email better inbox placement and deliverability that scales with your sending, automatically a"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+      "date": "2026-12-01",
+      "summary": "Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-s"
+    },
+    {
+      "title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, co"
+    },
+    {
+      "title": "Introducing AWS Continuum for software supply chain (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks o"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "date": "2026-12-01",
+      "summary": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You c"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+      "date": "2026-12-01",
+      "summary": "Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows,"
+    },
+    {
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "date": "2026-12-01",
+      "summary": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock\u2019s enterprise-grade security and data privacy protections. \nDevelopers can use Amazon Ergo to "
+    },
+    {
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "date": "2026-12-01",
+      "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as wel"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+      "date": "2026-12-01",
+      "summary": "Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself an"
+    },
+    {
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "date": "2026-12-01",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cy"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before sele"
+    },
+    {
+      "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+      "date": "2026-12-01",
+      "summary": "AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resou"
+    },
+    {
+      "title": "Amazon Athena powered by DuckDB, now available in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+      "date": "2026-12-01",
+      "summary": "Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena\u2019s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spr"
+    },
+    {
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+      "date": "2026-12-01",
+      "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data "
+    },
+    {
+      "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+      "date": "2026-12-01",
+      "summary": "Amazon Redshift now offers the Redshift extension for DuckDB, an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with"
+    },
+    {
+      "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+      "date": "2026-12-01",
+      "summary": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set. AI workloads grow faster and less predictably than traditional cloud workloads, "
+    },
+    {
+      "title": "Introducing AWS Continuum for agents (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers buil"
+    },
+    {
+      "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+      "date": "2026-12-01",
+      "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose"
+    },
+    {
+      "title": "AWS Quick Now Consumes Agent Context from AWS Context",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+      "date": "2026-12-01",
+      "summary": "AWS Quick can now consume agent context from AWS Context, enhancing agentic interactions in Quick with all of your enterprise knowledge. Most organizations use their own terms, phrases, and acronyms that are scattered across internal resources and not known to foundation AI models. AWS Context is a "
+    },
+    {
+      "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one"
+    },
+    {
+      "title": "AWS Greenlight (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread "
+    },
+    {
+      "title": "AWS Context is now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including A"
+    },
+    {
+      "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "date": "2026-12-01",
+      "summary": "Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for th"
+    },
+    {
+      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+      "date": "2026-12-01",
+      "summary": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM), in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable ident"
+    },
+    {
+      "title": "Introducing AWS Continuum web app (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across th"
+    },
+    {
+      "title": "\u200b\u200b\u200b\u200bAmazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview\u200b\u200b\u200b",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+      "date": "2026-12-01",
+      "summary": "\u200b\u200b\u200b\u200b\u200b\u200b\u200bAmazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.\u200b\u200b\u200b\u200b\u200b\u200b \n\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200bAmazon EC"
+    },
+    {
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI tra"
+    },
+    {
+      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+      "date": "2026-12-01",
+      "summary": "Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The rol"
+    },
+    {
+      "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+      "date": "2026-12-01",
+      "summary": "Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand agent costs, measure their applications' reliability goals over time, and auto-trigger"
+    },
+    {
+      "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+      "date": "2026-12-01",
+      "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized ins"
+    },
+    {
+      "title": "AWS announces preview of AWS Credential Daemon for on-host credentials management",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+      "date": "2026-12-01",
+      "summary": "AWS announces the preview of AWS Credential Daemon (credsd), a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CL"
+    },
+    {
+      "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+      "date": "2026-12-01",
+      "summary": "AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum"
+    },
+    {
+      "title": "\u200bIntroducing AWS Continuum for threats (Gated Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+      "date": "2026-12-01",
+      "summary": "\u200bToday, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate th"
+    },
+    {
+      "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+      "date": "2026-12-01",
+      "summary": "\u200b\u200bStarting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are t"
+    },
+    {
+      "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+      "date": "2026-12-01",
+      "summary": "AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intens"
+    },
     {
       "title": "AWS Interconnect - last mile is now generally available with AT&T",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
@@ -26,6 +392,42 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
       "date": "2026-11-30",
       "summary": "Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Q"
+    },
+    {
+      "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+      "date": "2026-11-30",
+      "summary": "Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost "
+    },
+    {
+      "title": "Amazon EBS now supports multi-Availability Zone volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+      "date": "2026-11-30",
+      "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availabi"
+    },
+    {
+      "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+      "date": "2026-11-30",
+      "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-"
+    },
+    {
+      "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+      "date": "2026-11-30",
+      "summary": "AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit, Astro, and more. One monthly plan cover"
+    },
+    {
+      "title": "AWS Transform now supports EBS Adaptive Volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+      "date": "2026-11-30",
+      "summary": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from thin-provisioned storage on premises, you see expected savings before you migrate, get a recommendation per volume "
+    },
+    {
+      "title": "Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+      "date": "2026-11-30",
+      "summary": "Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most."
     },
     {
       "title": "Find, buy, and pull premium container content on Amazon ECR Public",
