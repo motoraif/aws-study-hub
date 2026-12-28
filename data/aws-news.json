@@ -1,8 +1,236 @@
 {
-  "updated": "2026-12-21 17:31 UTC",
+  "updated": "2026-12-28 18:29 UTC",
   "note": "Cumulative AWS What's New archive. Auto-appended weekly by GitHub Actions. Do not edit manually.",
-  "count": 995,
+  "count": 1038,
   "items": [
+    {
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "date": "2026-12-28",
+      "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;A that Quick customers in AWS GovCloud (US-West) already use. \nWith Flows, you describe a process in chat and Quick builds an "
+    },
+    {
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "date": "2026-12-24",
+      "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-perform"
+    },
+    {
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "date": "2026-12-24",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5132746 (RDS version 14.00.3570.2.v1), SQL Se"
+    },
+    {
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "date": "2026-12-23",
+      "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances. If you have FIPS requirements, such as workloads subject to the Federal Risk and Authorization Management Progr"
+    },
+    {
+      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+      "date": "2026-12-23",
+      "summary": "AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade. \nThe benefit for customers is a direct path to a current Windows release on the WorkSpaces they "
+    },
+    {
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "date": "2026-12-23",
+      "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) ap-south-1, and Asia Pacific (Tokyo) ap-northeast-1. With this launch, you can start building in a Region closer to you and your users. \nWhen you sign "
+    },
+    {
+      "title": "Amazon Aurora now supports PostgreSQL\u202f18.7, 17.12, 16.16, 15.20, and 14.25",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "date": "2026-12-23",
+      "summary": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which include bug fixes from the PostgreSQL community and Aurora-specific enhancements. We recommend upgrading to the latest minor versions to benefit from these improvements and addres"
+    },
+    {
+      "title": "Amazon EC2 M9g instances are now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
+      "date": "2026-12-23",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-designed CPUs, delivering the best price performance for memory-intensive workloads runn"
+    },
+    {
+      "title": "Amazon EC2 C9g instances are now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/",
+      "date": "2026-12-23",
+      "summary": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance fo"
+    },
+    {
+      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "date": "2026-12-23",
+      "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirements, including those in financial services, healthcare, and the public sector, can"
+    },
+    {
+      "title": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/",
+      "date": "2026-12-23",
+      "summary": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbourne), Asia Pacific (Malaysia), Asia Pacific (New Zealand), Asia Pacific (Thailand)"
+    },
+    {
+      "title": "AWS Account Management now supports self-service account reopening",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+      "date": "2026-12-23",
+      "summary": "Today, AWS Account Management announces self-service account reopening for AWS accounts. You can now reopen a standalone, management, or member account that you closed yourself, during the post-closure period. Previously, you needed to contact&nbsp;AWS Support to reopen a closed account. \nTo reopen "
+    },
+    {
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
+      "date": "2026-12-22",
+      "summary": "You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), and Europe (Milan, Spain). \nWith direct streaming ingestion, your applications, devi"
+    },
+    {
+      "title": "Amazon Cognito now supports shared managed login branding",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+      "date": "2026-12-22",
+      "summary": "Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. Managed "
+    },
+    {
+      "title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+      "date": "2026-12-22",
+      "summary": "Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system u"
+    },
+    {
+      "title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+      "date": "2026-12-22",
+      "summary": "Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. \nAmazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures ("
+    },
+    {
+      "title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+      "date": "2026-12-22",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazo"
+    },
+    {
+      "title": "Amazon EC2 M8gd instances are now available in additional regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+      "date": "2026-12-22",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over G"
+    },
+    {
+      "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+      "date": "2026-12-22",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances, powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads runn"
+    },
+    {
+      "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+      "date": "2026-12-22",
+      "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% hi"
+    },
+    {
+      "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+      "date": "2026-12-22",
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They ha"
+    },
+    {
+      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "date": "2026-12-22",
+      "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Se"
+    },
+    {
+      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+      "date": "2026-12-22",
+      "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once suffi"
+    },
+    {
+      "title": "AWS Organizations now protects primary email with multi-party approval",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+      "date": "2026-12-22",
+      "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations\u2019s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can ini"
+    },
+    {
+      "title": "Amazon VPC now supports custom rule limits for individual security groups",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+      "date": "2026-12-21",
+      "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups. \nA security group acts as a virtual firewall for your EC2 instances and other AWS res"
+    },
+    {
+      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+      "date": "2026-12-21",
+      "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simula"
+    },
+    {
+      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+      "date": "2026-12-21",
+      "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).  Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approa"
+    },
+    {
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "date": "2026-12-21",
+      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible custom"
+    },
+    {
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "date": "2026-12-21",
+      "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect yo"
+    },
+    {
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "date": "2026-12-21",
+      "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica"
+    },
+    {
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "date": "2026-12-21",
+      "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers acr"
+    },
+    {
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+      "date": "2026-12-21",
+      "summary": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participa"
+    },
+    {
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+      "date": "2026-12-21",
+      "summary": "Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, elimi"
+    },
+    {
+      "title": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+      "date": "2026-12-21",
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for "
+    },
+    {
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/",
+      "date": "2026-12-21",
+      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work. \nClaude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality"
+    },
+    {
+      "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+      "date": "2026-12-21",
+      "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers. \nMany organizations require LDAPS for all Active Directory connections as part o"
+    },
+    {
+      "title": "Amazon SQS now supports up to 100 message attributes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+      "date": "2026-12-21",
+      "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with"
+    },
+    {
+      "title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+      "date": "2026-12-21",
+      "summary": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for W"
+    },
     {
       "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
@@ -98,6 +326,24 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
       "date": "2026-12-18",
       "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. The December 2026 MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch"
+    },
+    {
+      "title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+      "date": "2026-12-18",
+      "summary": "AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support. The new Region also "
+    },
+    {
+      "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+      "date": "2026-12-18",
+      "summary": "Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a faulty update, application change, or configuration issue affects a WorkSpace, you can pick a point in time before the problem started and recover it you"
+    },
+    {
+      "title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+      "date": "2026-12-18",
+      "summary": "AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the I"
     },
     {
       "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
@@ -350,6 +596,18 @@
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
       "date": "2026-12-16",
       "summary": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. DynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed DynamoDB data. Pr"
+    },
+    {
+      "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
+      "date": "2026-12-16",
+      "summary": "AWS Continuum for penetration testing now checks whether the HTTPS endpoints in your web application accept post-quantum key exchange over TLS 1.3. Post-quantum algorithms used for key exchange help protect data in transit from decryption attempts using quantum computers. The check runs as part of y"
+    },
+    {
+      "title": "Amazon Connect Customer now supports voicemail for contact center agents",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
+      "date": "2026-12-16",
+      "summary": "Amazon Connect Customer now offers voicemail functionality, allowing callers to leave messages for agents when they are unavailable. This feature ensures customer inquiries are captured even when agents cannot immediately respond, improving service levels and reducing abandoned calls. \nVoicemails ar"
     },
     {
       "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
